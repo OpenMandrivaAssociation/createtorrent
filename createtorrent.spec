@@ -18,7 +18,7 @@ BuildRequires:	automake
 BuildRequires:	libtool-base
 BuildRequires:	slibtool
 BuildRequires:	make
-BuildRequires: openssl-devel
+BuildRequires: pkgconfig(openssl)
 
 %description
 CreateTorrent is a small and fast command line utility for all Linux
