@@ -102,5 +102,5 @@ rm -rf $RPM_BUILD_ROOT
 * Thu Sep 22 2005 Götz Waschk <waschk@mandriva.org> 1.0.0-2mdk
 - Rebuild
 
-* Sun Sep 19 2004 G�tz Waschk <waschk@linux-mandrake.com> 1.0.0-1mdk
+* Sun Sep 19 2004 Götz Waschk <waschk@linux-mandrake.com> 1.0.0-1mdk
 - initial package
