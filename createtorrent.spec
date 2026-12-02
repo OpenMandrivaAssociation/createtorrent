@@ -1,6 +1,6 @@
 %define name createtorrent
 %define version 1.1.4
-%define release 7
+%define release 8
 
 Summary: Create torrent files for BitTorrent
 Name: %{name}
@@ -28,7 +28,7 @@ of files that are grouped together into a directory.
 
 %prep
 %setup -q
-%patch0 -p1
+%patch 0 -p1
 
 %build
 # patch0
